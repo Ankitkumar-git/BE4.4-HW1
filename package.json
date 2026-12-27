@@ -1,0 +1,16 @@
+{
+  "name": "be4.4_hw1",
+  "version": "1.0.0",
+  "description": "Restaurant update API using Express and Mongoose",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
